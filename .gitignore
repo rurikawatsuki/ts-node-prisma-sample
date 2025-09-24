@@ -1,0 +1,14 @@
+# 依存物・ビルド成果物
+node_modules/
+dist/
+
+# 環境変数ファイル（example はコミット）
+.env*
+!.env.development.example
+!.env.production.example
+
+# Prisma のローカルキャッシュ
+.prisma/
+
+# ローカル開発用 SQLite DB
+prisma/dev.db
